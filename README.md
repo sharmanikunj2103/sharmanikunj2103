@@ -15,6 +15,6 @@ I build and review healthcare AI and data tools so people in the USA can trust t
 
 ## Publications and peer review
 
-I am an author on 7 papers. I have completed 9 reviews, including reviews for Journal of Imaging Informatics in Medicine and JMIR Medical Informatics in Dec 2026.
+I am an author on 7 papers. I have completed 8 peer reviews across 4 venues, including reviews for Journal of Imaging Informatics in Medicine and JMIR Medical Informatics in Dec 2026.
 
 ORCID: [0009-0008-2637-1236](https://orcid.org/0009-0008-2637-1236)
