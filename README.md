@@ -2,7 +2,7 @@
 
 I am a Senior Business Intelligence Engineer at Amazon. I am an IEEE Senior Member. I am pursuing a PhD in Healthcare AI at Medi-Caps University. I started in July 2026.
 
-I build and review healthcare AI and data tools so people in the USA can trust the systems that support their care and decisions.
+I build and review healthcare AI and data tools, with careful checks and plain measurement.
 
 ## Focus
 
